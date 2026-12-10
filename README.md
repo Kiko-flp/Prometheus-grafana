@@ -13,3 +13,5 @@
 7. [Consultas personalizadas y paneles](puntos/07_consultas_paneles.md)
 8. [Alertas por correo electrónico con Gmail](puntos/08_alertas_gmail.md)
 9. [Monitorización de bases de datos MariaDB](puntos/09_mariadb.md)
+10. [Monitorización del servidor web Apache](puntos/10_web.md)
+10. [Monitorización de un servidor Web](puntos/10_web.md)
